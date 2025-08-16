@@ -1,0 +1,53 @@
+.product-card-row {
+  display: flex;
+  flex-direction: column;  /* ✅ make each card self-contained */
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: #979696;
+  padding: 12px;
+}
+
+.product-image-row {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 4px;
+  margin-bottom: 12px;
+}
+
+.product-info-row {
+  flex: 1;
+  text-align: center;
+}
+
+.product-name {
+  margin: 0 0 6px;
+  font-size: 23 px;
+  font-weight: bold;
+}
+
+.product-description {
+  margin: 0 0 8px;
+  font-size: 25px;
+  color: #555;
+}
+
+.product-price {
+  margin: 0 0 10px;
+  font-size: 20px;
+  font-weight: bold;
+  color: green;
+}
+
+.buy-button {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.buy-button:hover {
+  background: #0056b3;
+}
